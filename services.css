@@ -1,0 +1,395 @@
+﻿/* ========================================
+   Services Page Styles
+   ======================================== */
+
+/* Services Hero Section */
+.services-hero {
+    background: linear-gradient(135deg, #0f3460 0%, #1a4e8c 50%, #0e2a47 100%);
+    color: #ffffff;
+    padding: 80px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.services-hero-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.services-hero-badge {
+    background-color: rgba(26, 158, 143, 0.2);
+    color: #1a9e8f;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+    border: 1px solid rgba(26, 158, 143, 0.3);
+    display: inline-block;
+}
+
+.services-hero-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 16px;
+    color: #ffffff;
+}
+
+.services-hero-desc {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.7;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* What We Offer Section */
+.what-we-offer {
+    background-color: #ffffff;
+    padding: 100px 20px;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 16px;
+}
+
+.section-subtitle {
+    font-size: 1rem;
+    color: #666666;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-bottom: 48px;
+}
+
+.service-card {
+    background-color: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-radius: 12px;
+    padding: 32px 24px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+    border-color: rgba(26, 158, 143, 0.2);
+}
+
+.service-icon {
+    width: 56px;
+    height: 56px;
+    background-color: #f0f7f5;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin: 0 auto 20px;
+}
+
+.service-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #1a1a2e;
+    margin-bottom: 12px;
+}
+
+.service-desc {
+    font-size: 13px;
+    color: #666666;
+    line-height: 1.5;
+}
+
+/* Our Process Section */
+.our-process {
+    background-color: #f8f9fa;
+    padding: 100px 20px;
+}
+
+.process-steps {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.process-step {
+    background-color: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-radius: 12px;
+    padding: 40px 24px;
+    text-align: center;
+    transition: all 0.3s ease;
+    flex: 0 0 auto;
+    min-width: 240px;
+    max-width: 280px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.process-step:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+    border-color: rgba(26, 158, 143, 0.2);
+}
+
+.process-step-number {
+    width: 56px;
+    height: 56px;
+    background-color: #1a9e8f;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(26, 158, 143, 0.3);
+}
+
+.process-step-icon {
+    font-size: 36px;
+    margin-bottom: 16px;
+    display: block;
+}
+
+.process-step-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 12px;
+}
+
+.process-step-desc {
+    font-size: 13px;
+    color: #666666;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+/* Services CTA Section */
+.services-cta {
+    background: linear-gradient(135deg, #0f3460 0%, #1a4e8c 100%);
+    color: #ffffff;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.services-cta .container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.cta-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+.cta-desc {
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+/* Responsive for Services Page */
+@media (max-width: 900px) {
+    .services-hero-title {
+        font-size: 2rem;
+    }
+
+    .process-steps {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .process-step {
+        max-width: 100%;
+        width: 100%;
+    }
+}
+
+/* ========================================
+   Little Known Facts Box
+   ======================================== */
+.little-known {
+    background-color: #f8f9fa;
+    padding: 70px 20px;
+}
+.little-known-box {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    flex-wrap: wrap;
+    background: #ffffff;
+    border: 1px solid rgba(0,0,0,0.06);
+    border-radius: 16px;
+    padding: 40px 32px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+.little-known-text { flex: 1; min-width: 260px; }
+.little-known-text h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.little-known-text h2::before { content: "💡"; font-size: 1.6rem; }
+.little-known-text ul {
+    color: #4a4a4a;
+    line-height: 1.8;
+    padding-left: 22px;
+}
+.little-known-text li { margin-bottom: 10px; }
+.little-known-image { flex: 0 0 auto; min-width: 260px; }
+.little-known-image img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+    object-fit: cover;
+    height: 260px;
+}
+
+/* Service card image */
+.service-card-image {
+    width: 100%;
+    height: 150px;
+    border-radius: 10px;
+    object-fit: cover;
+    margin-bottom: 14px;
+    background: #eef2f7;
+}
+
+/* Little known fact pill inside cards */
+.little-known-fact {
+    display: block;
+    font-size: 11.5px;
+    color: var(--theme-color, #1a9e8f);
+    font-weight: 700;
+    margin-top: 10px;
+    text-align: center;
+    letter-spacing: 0.3px;
+}
+
+/* Read more button styling */
+.btn-readmore {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 8px;
+    width: 100%;
+    justify-content: center;
+}
+
+/* ========================================
+   Service Page Theme Colors
+   ======================================== */
+:root {
+    --theme-color: #1a9e8f;
+    --theme-dark: #157a6f;
+}
+body.theme-healthcare { --theme-color: #1a9e8f; --theme-dark: #157a6f; }
+body.theme-it { --theme-color: #2563eb; --theme-dark: #1d4ed8; }
+body.theme-education { --theme-color: #7c3aed; --theme-dark: #6d28d9; }
+body.theme-hr { --theme-color: #f59e0b; --theme-dark: #d97706; }
+body.theme-finance { --theme-color: #059669; --theme-dark: #047857; }
+body.theme-civil { --theme-color: #6b7280; --theme-dark: #4b5563; }
+body.theme-sales { --theme-color: #e11d48; --theme-dark: #be123c; }
+body.theme-project { --theme-color: #4f46e5; --theme-dark: #4338ca; }
+body.theme-socialmedia { --theme-color: #db2777; --theme-dark: #be185d; }
+
+/* Themed primary button */
+.theme-it .btn-primary,
+.theme-education .btn-primary,
+.theme-hr .btn-primary,
+.theme-finance .btn-primary,
+.theme-civil .btn-primary,
+.theme-sales .btn-primary,
+.theme-project .btn-primary,
+    .theme-socialmedia .btn-primary {
+    background-color: var(--theme-color);
+}
+.theme-it .btn-primary:hover,
+.theme-education .btn-primary:hover,
+.theme-hr .btn-primary:hover,
+.theme-finance .btn-primary:hover,
+.theme-civil .btn-primary:hover,
+.theme-sales .btn-primary:hover,
+.theme-project .btn-primary:hover,
+    .theme-socialmedia .btn-primary:hover {
+    background-color: var(--theme-dark);
+}
+
+/* Themed hero gradient - all sectors including healthcare */
+body.theme-healthcare .services-hero,
+body.theme-it .services-hero,
+body.theme-education .services-hero,
+body.theme-hr .services-hero,
+body.theme-finance .services-hero,
+body.theme-civil .services-hero,
+body.theme-sales .services-hero,
+body.theme-project .services-hero,
+body.theme-socialmedia .services-hero {
+    background: linear-gradient(135deg, var(--theme-dark) 0%, var(--theme-color) 70%, rgba(0,0,0,0.2) 100%);
+}
+body.theme-healthcare .services-hero-badge,
+body.theme-it .services-hero-badge,
+body.theme-education .services-hero-badge,
+body.theme-hr .services-hero-badge,
+body.theme-finance .services-hero-badge,
+body.theme-civil .services-hero-badge,
+body.theme-sales .services-hero-badge,
+body.theme-project .services-hero-badge,
+body.theme-socialmedia .services-hero-badge {
+    background: rgba(255,255,255,0.15);
+    color: #ffffff;
+    border-color: rgba(255,255,255,0.3);
+}
+
+@media (max-width: 480px) {
+    .services-hero-title {
+        font-size: 1.75rem;
+    }
+
+    .section-title {
+        font-size: 1.5rem;
+    }
+
+    .cta-title {
+        font-size: 1.5rem;
+    }
+
+    .little-known-box {
+        padding: 28px 20px;
+    }
+}

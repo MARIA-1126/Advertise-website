@@ -111,10 +111,16 @@ img {
     width: auto;
 }
 
+.nav-links {
+    margin-left: auto;
+    margin-right: 10px;
+}
+
 .nav-links ul {
     display: flex;
     align-items: center;
     gap: 2px;
+    margin-left: auto;
 }
 
 .nav-links li {

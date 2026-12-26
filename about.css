@@ -144,6 +144,7 @@
 
 .milestones .container {
     max-width: 1000px;
+    padding: 0 20px;
 }
 
 .section-title {
@@ -186,90 +187,6 @@
     padding-right: 50%;
     position: relative;
     margin-bottom: 60px;
-}
-/* Milestones CTA */
-.milestones-cta {
-    background: linear-gradient(135deg, #0f3460 0%, #1a4e8c 100%);
-    color: #ffffff;
-    padding: 60px 20px;
-    text-align: center;
-}
-
-.milestones-cta .container {
-    max-width: 700px;
-    margin: 0 auto;
-}
-
-.milestones-cta h3 {
-    font-size: 1.5rem;
-    font-weight: 700;
-    margin-bottom: 16px;
-}
-
-.milestones-cta p {
-    font-size: 1rem;
-    color: rgba(255, 255, 255, 0.9);
-    margin-bottom: 24px;
-    line-height: 1.6;
-}
-
-/* Responsive for About Page */
-@media (max-width: 900px) {
-    .philosophy-grid {
-        grid-template-columns: 1fr;
-        gap: 40px;
-    }
-
-    .about-hero-content {
-        flex-direction: column;
-        text-align: center;
-        gap: 40px;
-    }
-
-    .about-hero-text {
-        order: 2;
-    }
-
-    .about-hero-image {
-        order: 1;
-    }
-
-    .about-hero-desc {
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-    .timeline::before {
-        left: 20px;
-    }
-
-    .timeline-item,
-    .timeline-item-right {
-        padding-right: 0;
-        padding-left: 80px;
-        justify-content: flex-start;
-    }
-
-    .timeline-item .timeline-date,
-    .timeline-item-right .timeline-date {
-        left: 0;
-        right: auto;
-    }
-}
-
-@media (max-width: 480px) {
-    .about-hero-title {
-        font-size: 1.8rem;
-    }
-
-    .philosophy-title {
-        font-size: 1.5rem;
-    }
-
-    .timeline-item,
-    .timeline-item-right {
-        padding-left: 60px;
-    }
 }
 
 .timeline-item-right {
@@ -334,4 +251,85 @@
     color: #666666;
     line-height: 1.6;
     margin-bottom: 0;
+}
+
+/* Responsive for About Page */
+@media (max-width: 900px) {
+    .philosophy-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .about-hero-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .about-hero-text {
+        order: 2;
+    }
+
+    .about-hero-image {
+        order: 1;
+    }
+
+    .about-hero-desc {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .timeline::before {
+        left: 20px;
+    }
+
+    .timeline-item,
+    .timeline-item-right {
+        padding-right: 0;
+        padding-left: 80px;
+        justify-content: flex-start;
+        margin-bottom: 50px;
+    }
+
+    .timeline-item .timeline-date,
+    .timeline-item-right .timeline-date {
+        left: 0;
+        right: auto;
+    }
+
+    .timeline-content {
+        max-width: none;
+        width: 100%;
+    }
+
+    .timeline-item .timeline-content {
+        margin-left: 0;
+    }
+
+    .timeline-item-right .timeline-content {
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-hero-title {
+        font-size: 1.8rem;
+    }
+
+    .philosophy-title {
+        font-size: 1.5rem;
+    }
+
+    .timeline-item,
+    .timeline-item-right {
+        padding-left: 60px;
+    }
+
+    .milestones {
+        padding: 60px 20px;
+    }
+
+    .section-subtitle {
+        margin-bottom: 40px;
+    }
 }

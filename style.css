@@ -107,7 +107,7 @@ img {
 }
 
 .nav-logo img {
-    height: 40px;
+    height: 54px;
     width: auto;
 }
 
@@ -265,7 +265,7 @@ img {
 .hero-badge {
     width: 200px;
     height: 100px;
-    background: rgba(255, 255, 255, 0.1);
+    background: #ffffff;
     border-radius: 12px;
     display: flex;
     align-items: center;
@@ -276,8 +276,10 @@ img {
 }
 
 .hero-badge img {
-    
-    object-fit:fill;
+    width: 100%;
+    height: 100%;
+    padding: 5px;
+    object-fit: contain;
 }
 
 .hero-title {
@@ -603,6 +605,35 @@ img {
     font-size: 12px;
     color: rgba(255, 255, 255, 0.5);
 }
+
+.whatsapp-float {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 1100;
+    display: flex;
+    width: 58px;
+    height: 58px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #25d366;
+    color: #ffffff;
+    font-size: 30px;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.25);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.whatsapp-float:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.whatsapp-float:focus-visible {
+    outline: 3px solid #0e2a47;
+    outline-offset: 3px;
+}
+
 /* ========================================
    Responsive
    ======================================== */
@@ -712,6 +743,14 @@ img {
     }
 
     .nav-logo img {
-        height: 32px;
+        height: 44px;
+    }
+
+    .whatsapp-float {
+        right: 16px;
+        bottom: 16px;
+        width: 54px;
+        height: 54px;
+        font-size: 28px;
     }
 }
